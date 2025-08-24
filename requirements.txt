@@ -1,0 +1,11 @@
+langchain
+langchain-mistralai
+deeplake
+tiktoken
+elevenlabs
+beautifulsoup4
+streamlit
+audio-recorder-streamlit
+streamlit-chat
+langchain-community
+git+https://github.com/openai/whisper.git 
