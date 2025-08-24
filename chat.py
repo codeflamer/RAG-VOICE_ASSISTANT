@@ -82,7 +82,7 @@ def display_conversation(history):
 
 def main():
     # Initialize Streamlit app with a title
-    st.write("# JarvisBase 🧙")
+    st.write("# ListenReply ")
    
     # Load embeddings and the DeepLake database
     active_loop_data_set_path = dataset_path
